@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>김한준 | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>김한준 <small>KIM HANJUN</small></h1>
+  <p class="sub">Biology × Coding · Bioinformatics 연구에 관심이 있습니다.</p>
+
+  <h2>About</h2>
+  <p>생물학 실험실 경험과 코딩 공부를 바탕으로, 단일세포·후성유전체 데이터를 분석해
+     bioinformatics workflow 전반을 이해하고 싶습니다.</p>
+
+  <!-- 객체지향으로 개선한 부분: 프로젝트 · 논문 · 부록 자료 -->
+  <h2>Research &amp; Papers</h2>
+  <div class="controls">
+    <input id="search" type="search" maxlength="50" placeholder="제목·설명·태그 검색 (예: ATAC)">
+    <select id="sort" aria-label="정렬">
+      <option value="newest">최신순</option>
+      <option value="oldest">오래된순</option>
+      <option value="title">제목순</option>
+    </select>
+    <button id="reset" type="button">초기화</button>
+  </div>
+  <div id="tag-bar"></div>
+  <p id="result-count"></p>
+  <p id="error" hidden></p>
+  <div id="item-list"></div>
+
+  <h2>Experience</h2>
+  <div class="item">
+    <b>줄기세포 생물학 실험실 연구 인턴</b>
+    <span>약 6개월</span>
+  </div>
+
+  <h2>Skills</h2>
+  <p>Python · Deep Learning · scRNA-seq / ATAC-seq / ChIP-seq 분석</p>
+
+  <h2>Contact</h2>
+  <p>📧 <a href="mailto:jun2521661@gmail.com">jun2521661@gmail.com</a><br>
+     💻 <a href="https://github.com/HanJ-KIM-edu">github.com/HanJ-KIM-edu</a></p>
+
+  <!-- 순서 중요: 의존하는 클래스가 먼저 로드되어야 함 -->
+  <script src="js/PortfolioItem.js"></script>
+  <script src="js/ItemRepository.js"></script>
+  <script src="js/FilterState.js"></script>
+  <script src="js/PortfolioView.js"></script>
+  <script src="js/PortfolioApp.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
